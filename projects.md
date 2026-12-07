@@ -16,6 +16,8 @@ In this course I've learned programming in C and learning how to use multiple fu
 1. Create my own personal portfolio
 2. Build more personal projects
 3. Become familiar with AI
+4. Master Git and Github
+![GitHub Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
 
 ---
 [Back to Home](./index.html)
