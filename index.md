@@ -18,7 +18,7 @@ intelligence, and web development*.
 
 [UC San Diego](https://www.ucsd.edu/)
 
-![UC San Diego](https://upload.wikimedia.org/wikipedia/commons/a/a1/UCSD_Seal.png)
+![Geisel Library](https://commons.wikimedia.org/wiki/Special:FilePath/Geisel_Library%2C_UC_San_Diego.jpg
 
 ---
 
